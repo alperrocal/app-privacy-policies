@@ -5,6 +5,8 @@ belongs in this repository.
 
 ## Published policies
 
+- [Mahjong: Zen Garden](https://alperrocal.github.io/app-privacy-policies/mahjong/) · [Support](https://alperrocal.github.io/app-privacy-policies/mahjong/support.html)
+
 - [Merge Kingdom](https://alperrocal.github.io/app-privacy-policies/merge-kingdom/)
 - [Lexicon Atlas](https://alperrocal.github.io/app-privacy-policies/lexicon-atlas/)
 
