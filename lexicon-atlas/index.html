@@ -13,7 +13,7 @@
     <header>
       <p class="eyebrow">Lexicon Atlas</p>
       <h1>Privacy Policy</h1>
-      <p class="updated">Effective date: August 29, 2026 · Last reviewed: December 20, 2026</p>
+      <p class="updated">Effective date: August 29, 2026 · Last reviewed: December 22, 2026</p>
     </header>
     <article>
       <p>Lexicon Atlas is designed to work without advertising or cross-app tracking. We do not sell personal data.</p>
@@ -28,7 +28,7 @@
       </section>
       <section>
         <h2>Usage analytics</h2>
-        <p>To improve lessons, Lexicon Atlas records how the app is used: for example when onboarding, a lesson or a review starts, finishes or is abandoned, when an answer is wrong or a hint is used, when a puzzle piece is revealed, and when Atlas Pass screens or purchases are opened, completed or cancelled. Each event carries a time, an app session identifier, the app version, its distribution type (App Store, TestFlight/testing or unknown), and short details such as the course, city, lesson number, exercise type or score. Distribution checks do not send Apple account identifiers or transaction receipts to our analytics service. Events never include typed answers, names or email addresses. When the sync service is enabled, these events are sent to it, linked to the account identifier, and kept while the account exists. You can turn this off in Settings → Share usage analytics; doing so also discards events not yet sent.</p>
+        <p>To improve lessons, Lexicon Atlas records how the app is used: for example when onboarding, a lesson or a review starts, finishes or is abandoned, when an answer is wrong or a hint is used, when a puzzle piece is revealed, and when Atlas Pass screens or purchases are opened, completed or cancelled. Each event carries a time, an app session identifier, the app version, its distribution type (App Store, TestFlight/testing or unknown), and short details such as the course, city, lesson number, exercise type or score. Distribution checks do not send Apple account identifiers or transaction receipts to our analytics service. Events never include typed answers, names or email addresses. When the sync service is enabled, these events are sent to it and linked to the account identifier. Detailed raw usage events are scheduled for deletion 30 days after our server receives them. We retain compact first/last observed days and first-week return indicators while the account exists; account deletion removes these summaries. You can turn this off in Settings → Share usage analytics; doing so also discards events not yet sent.</p>
         <p>When usage analytics sharing is enabled in a version with Firebase configured, Google Analytics for Firebase also receives the filtered product events, app version, language, course/level and distribution labels, and basic app/device/session information. Google assigns a random app-instance identifier and can infer general location from masked IP addresses; the app does not request Location Services for analytics. StoreKit purchase/subscription events may include the product and price. We do not send our account identifiers, names, email addresses, typed answers, session UUIDs or transaction receipts to Firebase. Advertising-ID and vendor-ID collection, advertising consent and advertising personalization are disabled.</p>
         <p>Turning sharing off disables Firebase collection and clears its on-device analytics data and app-instance identifier as well as our unsent event queue. Account/workspace deletion also resets the on-device Firebase analytics data. Our account deletion removes the account-linked records in our sync service; it does not identify or delete previously collected, separately held Google Analytics aggregates. Google's processing and retention are described in <a href="https://firebase.google.com/support/privacy">Google's Firebase privacy information</a> and <a href="https://support.google.com/analytics/answer/11593727">Analytics data collection information</a>.</p>
         <p>Versions with expanded monitoring also record coarse friend/challenge actions, observed progress and profile counts, badge categories, notification/widget opens, and bounded service success/failure categories and elapsed times. Restored progress is identified as a current snapshot, not a newly earned achievement. Badge events describe newly announced awards; a delayed weekly award can be announced after its original earning date. No friend's identity, invite code, notification token, network address, response body or error message is included in these monitoring events. Verified interactive StoreKit purchases may be reported through Google's native purchase integration; restores are not reported as new sales and sandbox purchases are not production revenue.</p>
@@ -45,7 +45,7 @@
       </section>
       <section>
         <h2>Retention and deletion</h2>
-        <p>Synced data is retained while the account exists. In Settings → Privacy &amp; account, choose “Delete account” to permanently delete the server account and associated profile, synced progress, friendships, activity, usage analytics, and device registrations. Sign in with Apple tokens are revoked during deletion when applicable. On-device learning data and Apple subscription records are not deleted by this action. Subscriptions can be managed in Apple ID settings.</p>
+        <p>Synced learning progress and account data are retained while the account exists. Completed automatic-job logs are scheduled for deletion seven days after completion. These schedules do not expire learning progress, XP, streaks, badges or challenge results. In Settings → Privacy &amp; account, choose “Delete account” to permanently delete the server account and associated profile, synced progress, friendships, activity, usage analytics, and device registrations. Sign in with Apple tokens are revoked during deletion when applicable. On-device learning data and Apple subscription records are not deleted by this action. Subscriptions can be managed in Apple ID settings.</p>
       </section>
       <section>
         <h2>Security</h2>
@@ -61,3 +61,4 @@
   </main>
 </body>
 </html>
+
