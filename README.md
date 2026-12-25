@@ -9,6 +9,7 @@ belongs in this repository.
 
 - [Merge Kingdom](https://alperrocal.github.io/app-privacy-policies/merge-kingdom/)
 - [Lexicon Atlas](https://alperrocal.github.io/app-privacy-policies/lexicon-atlas/)
+- [JetztBereit B1](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/support.html)
 
 Each app uses its own directory (`<app-slug>/index.html`). Add another app by
 creating its directory and linking it from the root `index.html`; do not reuse
