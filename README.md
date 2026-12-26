@@ -11,6 +11,7 @@ belongs in this repository.
 - [Lexicon Atlas](https://alperrocal.github.io/app-privacy-policies/lexicon-atlas/)
 - [JetztBereit B1](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/support.html)
 - [JetztBereit A2](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a2/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a2/support.html)
+- [JetztBereit B2](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b2/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b2/support.html)
 
 Each app uses its own directory (`<app-slug>/index.html`). Add another app by
 creating its directory and linking it from the root `index.html`; do not reuse
