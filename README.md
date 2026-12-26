@@ -10,6 +10,7 @@ belongs in this repository.
 - [Merge Kingdom](https://alperrocal.github.io/app-privacy-policies/merge-kingdom/)
 - [Lexicon Atlas](https://alperrocal.github.io/app-privacy-policies/lexicon-atlas/)
 - [JetztBereit B1](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/support.html)
+- [JetztBereit A1](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a1/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a1/support.html)
 - [JetztBereit A2](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a2/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-a2/support.html)
 - [JetztBereit B2](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b2/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b2/support.html)
 
