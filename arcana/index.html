@@ -31,11 +31,11 @@
   <header>
     <p class="brand">Arcana: Bottle Sort</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Last updated: December 26, 2026 · Applies to the iOS app</p>
+    <p class="meta">Last updated: December 28, 2026 · Applies to the iOS app</p>
   </header>
 
   <div class="summary">
-    Your puzzle progress and profile are stored on your device. You do not need an account to play.
+    Your puzzle progress and profile are stored on your device. Optional Game Center sign-in and iCloud can sync progress between your Apple devices. You do not need an account to play.
     Arcana offers optional rewarded ads through Google AdMob. Google may process device and advertising information;
     privacy choices and tracking permission apply where relevant.
   </div>
@@ -51,7 +51,23 @@
   <p>The game also keeps a local activity log containing gameplay events such as level starts and completions, moves,
     completion times, tool use, and reward events, together with timestamps and a randomly generated session identifier.
     This helps us investigate gameplay issues when a log is provided for support. Arcana does not automatically upload
-    this log or your game save to a developer-operated server. We do not operate an online account or cloud-save service for this game.</p>
+    this log or your game save to a developer-operated server. We do not operate a developer account system or developer-hosted cloud-save server.</p>
+
+  <h2>Optional Game Center and iCloud progress</h2>
+  <p>On supported Apple devices, Arcana offers Game Center sign-in and uses Apple's private iCloud key-value storage
+    to synchronize your game progress between devices using the same Game Center player and iCloud account.
+    Apple manages sign-in. Arcana does not receive your Apple password or email address.</p>
+  <p>Synced saves contain your chosen display name and familiar portrait, completed levels and scores, recipes,
+    themes, crystal balance, tools, tutorial acknowledgements, ad-unlocked levels, and daily activity and reward records.
+    The app uses a shortened hash of the Game Center player identifier to separate players' saves and a device branch identifier
+    derived from Apple's identifier for this vendor to distinguish offline changes. These identifiers and saves are stored
+    locally and in your private Apple sync storage; Arcana does not send them to a developer server or to AdMob.
+    Language, sound and haptic settings and the gameplay activity log remain local. Premium ownership is verified
+    separately by StoreKit and is not granted by a synced save.</p>
+  <p>Without Game Center sign-in or available iCloud storage, you can continue playing locally. Synchronization may be delayed
+    or unavailable while offline. If devices have conflicting progress, the game asks which complete save to keep;
+    it does not add their crystal balances or tool inventories together. You can manage Game Center and iCloud access
+    through your Apple device settings.</p>
 
   <h2>2. Optional advertisements and consent</h2>
   <p>Levels 1–20 are free. Later levels can be unlocked permanently, one at a time, by completing a rewarded ad,
@@ -110,6 +126,9 @@
     its local app data from the device; using iOS's Offload App option may retain app data. Copies in device backups are
     controlled by your Apple backup settings and may be restored later. We cannot remotely retrieve or delete a game save
     that exists only on your device.</p>
+  <p>Deleting the app does not automatically delete copies of your progress in iCloud. Apple controls iCloud storage,
+    account access and retention under your Apple settings. Removing local data while sync is enabled may allow
+    cloud progress to be restored later. We do not have developer-server access to retrieve or delete your private iCloud save.</p>
   <p>Support information may remain in GitHub Issues according to GitHub's retention controls. Avoid posting private information;
     contact us through the tracker if you need help removing content you submitted. Google and its partners retain information
     they process according to their respective privacy policies and applicable requirements. Deleting Arcana does not automatically
