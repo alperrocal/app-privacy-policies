@@ -9,6 +9,7 @@ belongs in this repository.
 
 - [Mahjong: Zen Garden](https://alperrocal.github.io/app-privacy-policies/mahjong/) · [Support](https://alperrocal.github.io/app-privacy-policies/mahjong/support.html)
 
+- [Lauf, Münchner!](https://alperrocal.github.io/app-privacy-policies/lauf-muenchner/) · [Support](https://alperrocal.github.io/app-privacy-policies/lauf-muenchner/support/)
 - [Merge Kingdom](https://alperrocal.github.io/app-privacy-policies/merge-kingdom/)
 - [Lexicon Atlas](https://alperrocal.github.io/app-privacy-policies/lexicon-atlas/)
 - [JetztBereit B1](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/privacy.html) · [Support](https://alperrocal.github.io/app-privacy-policies/jetztbereit-b1/support.html)
